@@ -1,4 +1,5 @@
-Background
+Background:
+
 The IR remote and receiver is a common device used in many applications such as televisions. The remote works by sending a unique series of light pulses depending on which button is pressed. The light is picked up by the receiver and converted into binary code for the microcontroller to process. The signal consists of a start signal, the specific command, the address of the remote, and a stop signal so it can be ready to pick up the next signal being sent.   
 
 Overview
