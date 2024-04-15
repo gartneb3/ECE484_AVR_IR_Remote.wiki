@@ -13,7 +13,7 @@ Wiring for this circuit is shown in the diagram below. This schematic has the ou
 
 Video Demonstration:
 
-A video demonstration of the project can be found here.
+A video demonstration of the project can be found here: https://www.youtube.com/shorts/Ko67-etwHF8
 
 
 
