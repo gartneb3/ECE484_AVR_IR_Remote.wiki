@@ -10,6 +10,8 @@ Circuit Setup:
 
 Basic wiring for this circuit is shown in the diagram below. This schematic assumes that TRIG has been assigned to pin 2 and ECHO to pin 3. Ensure VCC goes to 5V and GND goes to an appropriate ground pin. Note: for pin configurations, see ultrasonic.h. See the README for more details.
 image
+![image](https://github.com/gartneb3/ECE484_AVR_IR_Remote/assets/158392727/b2b27aae-b876-4d36-bf0d-afd0ee256a3e)
+
 
 Embedded Analysis:
 
