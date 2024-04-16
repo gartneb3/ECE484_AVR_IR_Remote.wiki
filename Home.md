@@ -7,7 +7,7 @@ Overview:
 
 This repository provides a solution on using an IR remote and receiver on an Arduino Uno R3 using an AVR toolchain to compile low-level embedded C and upload it to the Arduino.
 
-Circuit Setup:
+Interfacing:
 
 Wiring for this circuit is shown in the diagram below. This schematic has the output assigned to pin 11. Ensure VCC goes to 5V and GND goes to an appropriate ground pin.
 ![image](https://github.com/gartneb3/ECE484_AVR_IR_Remote/assets/158392727/b2b27aae-b876-4d36-bf0d-afd0ee256a3e)
